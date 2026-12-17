@@ -1,136 +1,186 @@
-# Moon Reinvention Hub
+# 🌐 Moon Hub 
 
-## Overview
+**A centralized SharePoint experience for employee onboarding, organizational knowledge, collaboration and engagement.**
 
-The Moon Reinvention Hub is a centralized knowledge and collaboration portal. It provides a single place to discover important information, access shared resources, explore initiatives, and find guidance for everyday work.
+Moon Hub is a modern SharePoint-based employee induction and knowledge management portal designed to bring essential organizational information, operational resources, initiatives and employee experiences together in one place.
 
-The Hub is designed for team members, new joiners, project stakeholders, and content administrators.
-
-## Purpose
-
-- Make essential information easy to find and understand.
-- Reduce time spent searching across different resources.
-- Support consistent knowledge sharing and collaboration.
-- Provide visibility into service commitments and improvement initiatives.
-- Encourage learning, engagement, and responsible working practices.
-- Keep reference information organized and up to date.
-
-## Main Sections
-
-| Section | Description |
-| --- | --- |
-| Home | Starting point with an introduction, updates, and navigation shortcuts. |
-| Organization | General information about the team, structure, and ways of working. |
-| Contracts | High-level information about scope, services, and delivery commitments. |
-| SLA Targets | Overview of service-level measures, including critical and non-critical targets. |
-| Key References | Frequently used resources, guidance, documents, and helpful links. |
-| Initiatives | Improvement activities, learning opportunities, recognition, and engagement programs. |
-| Security & Professionalism | General security awareness, responsible access, and professional conduct. |
-| Admin | Guidance for reviewing, updating, and maintaining site content. |
-
-Sections and labels may evolve as the Hub develops.
-
-## Getting Started
-
-1. Open the Hub using the access method provided by your team.
-2. Start on the Home page to understand the available content.
-3. Use the navigation menu to locate a relevant section.
-4. Follow the resources and guidance provided on each page.
-5. If a resource is unavailable or outdated, notify the designated content owner or support contact.
-
-Some resources may require additional permissions.
-
-## Key Features
-
-### Centralized Knowledge
-Organized pages and reference materials help users locate common information without relying on multiple sources.
-
-### Service-Level Information
-SLA pages explain relevant service measures, performance expectations, and the distinction between critical and non-critical targets. Refer to approved source documents for exact definitions and thresholds.
-
-### Initiatives and Engagement
-Dedicated areas highlight improvement ideas, learning, achievements, and activities that encourage participation.
-
-### Resource Access
-The Hub can provide shortcuts to documents, dashboards, forms, and applications where these are available and approved.
-
-### Content Management
-Authorized editors can maintain pages, update references, and keep the information accurate and accessible.
-
-## Content Maintenance Workflow
-
-**Review → Update → Validate → Approve → Publish → Monitor**
-
-1. **Review:** Check the existing page and identify what needs to change.
-2. **Update:** Revise text, links, files, or page components as appropriate.
-3. **Validate:** Check accuracy, readability, formatting, and resource availability.
-4. **Approve:** Follow the applicable review and approval process.
-5. **Publish:** Release the approved changes.
-6. **Monitor:** Confirm the published page works as intended and remains current.
-
-## Suggested Review Schedule
-
-| Content type | Suggested frequency |
-| --- | --- |
-| Announcements and frequently changing information | Monthly or when changes occur |
-| Contact information and resource links | Monthly |
-| Reference documents and embedded resources | Quarterly |
-| Navigation and page structure | Quarterly |
-| Service-level descriptions and policies | Whenever approved changes occur; at least annually |
-| Site-wide content and access review | Quarterly |
-
-These are suggested maintenance intervals, not mandatory organizational policies.
-
-## Publishing Checklist
-
-Before publishing an update, confirm that:
-
-- [ ] Content is accurate, relevant, and clearly written.
-- [ ] Page headings and navigation labels are consistent.
-- [ ] Links and referenced resources work correctly.
-- [ ] Embedded documents or applications display as expected.
-- [ ] Formatting is readable on desktop and mobile screens.
-- [ ] Access permissions are appropriate for the intended audience.
-- [ ] Sensitive information is handled according to applicable requirements.
-- [ ] Outdated or duplicate information has been addressed.
-- [ ] The published version has been checked.
-
-## Access and Security
-
-- Access to the Hub and its resources depends on assigned permissions.
-- Only authorized users should edit, publish, or manage site content.
-- Avoid adding confidential information unless the location and audience are approved.
-- Follow applicable information security, privacy, and acceptable-use guidance.
-- Report broken links, access issues, or inaccurate information to the designated support contact.
-
-## Roles and Responsibilities
-
-| Role | General responsibility |
-| --- | --- |
-| Site Owner | Oversees the Hub, its structure, access, and overall quality. |
-| Content Owner | Ensures information in an assigned area is accurate and current. |
-| Content Editor | Updates pages and resources in line with approved changes. |
-| Reviewer | Checks content quality and completeness before publication. |
-| Site User | Uses resources responsibly and reports issues when noticed. |
-
-One person may perform more than one role, depending on the team's setup.
-
-## Troubleshooting
-
-- **Page not accessible:** Confirm that you have the required permissions and use the correct access method.
-- **Broken resource link:** Report the affected page and link to the content owner.
-- **Outdated information:** Request a review and provide the correct or most recent source if available.
-- **Embedded content not loading:** Check your access to the underlying resource and try refreshing the page.
-- **Navigation issue:** Return to the Home page or contact the site administrator.
-
-## Document Maintenance
-
-This README provides a general overview of the Hub and should be reviewed whenever the site structure, features, content ownership, or maintenance process changes.
-
-**Document type:** General README  
-**Scope:** Functional overview and content management guidance  
-**Version:** 1.0
+The portal provides a structured experience for new joiners and existing employees to understand the organization, explore its operations, discover initiatives and access important resources through a single platform.
 
 ---
 
-*This document intentionally excludes organization-specific names, internal URLs, confidential account details, and proprietary references.*
+## 🎬 Project Demo
+
+https://github.com/user-attachments/assets/83ca42ac-72fb-47bf-9a59-5067adde8f32
+
+
+https://github.com/user-attachments/assets/5e12e2fd-85cc-4a38-b630-649b737eb1ed
+
+
+
+
+---
+
+## ✨ Key Highlights
+
+- **Centralized Knowledge Hub:** A single destination for organizational information, resources and important links.
+- **Guided Employee Induction:** A structured onboarding journey for new joiners.
+- **Organizational Visibility:** Explore organizational structure, leadership and teams.
+- **Operational Knowledge:** Access contract information, delivery context and governance references.
+- **Initiative Discovery:** Explore continuous improvement, learning, automation and employee engagement initiatives.
+- **Integrated Ecosystem:** Quick access to business applications, trackers and operational tools.
+- **Security Awareness:** Practical security, compliance and workplace professionalism guidance.
+- **Content Governance:** Dedicated administration guidelines for ongoing content maintenance.
+
+---
+
+## 🧭 Portal Modules & Navigation
+
+### 01. Home
+The central landing page introducing the portal and providing intuitive navigation to key sections.
+
+### 02. Guided Journey – New Joiner Induction
+A structured induction experience designed to help new employees understand the organization and its working environment.
+
+Key elements:
+- New Joiner Spotlight
+- Interactive induction experience
+- Guided navigation
+- Induction reference materials
+
+### 03. Who We Are
+An overview of the organization, its purpose, core values, people and working culture.
+
+### 04. Who We Serve
+Introduces the client organization, its business, products, purpose and values, helping employees understand the broader business context.
+
+### 05. Organization Structure
+Provides visibility into:
+- Leadership and organizational hierarchy
+- Account structure
+- Teams and business functions
+- Organizational alignment
+
+### 06. Delivery & Contracts
+A centralized reference for understanding different engagements and delivery functions.
+
+Information includes:
+- Contract details
+- Scope of services
+- Delivery context
+- Technologies and capabilities
+- Governance and ways of working
+
+### 07. Our Initiatives
+A dedicated space showcasing initiatives and programs across the organization.
+
+### 08. People Connect
+Brings together employee engagement activities, events, celebrations, team interactions and shared experiences.
+
+### 09. Key References
+A centralized collection of important resources, including:
+- Distribution lists
+- Account guidelines
+- Troubleshooting references
+- Frequently used links
+- PMO support contacts
+- Do's and Don'ts
+
+### 10. Security & Professionalism
+Promotes security awareness and professional workplace practices through practical guidance and visual storytelling.
+
+Topics include:
+- Information security
+- Phishing awareness
+- Password management
+- Secure collaboration
+- Data protection
+- Code of Business Ethics
+- Workplace professionalism and conduct
+
+### 11. Admin Guidelines
+A reference for portal administrators and content owners covering:
+- Content review and ownership
+- Update and publishing guidelines
+- Web part management
+- Link validation
+- Content maintenance practices
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Microsoft SharePoint Online | Portal development and content management |
+| Modern SharePoint Pages | Page layouts and navigation |
+| SharePoint Web Parts | Content presentation and interactive sections |
+| Power Automate | Workflow and process automation |
+| Microsoft 365 | Organizational collaboration and resources |
+
+---
+
+## 🎨 UI & UX Approach
+
+The portal follows a clean, modern and user-friendly design philosophy.
+
+- Structured navigation and categorized content.
+- Consistent visual language across pages.
+- Card-based layouts for easier content discovery.
+- Visual storytelling to improve information consumption.
+- Quick links for frequently accessed resources.
+- Modern SharePoint page layouts.
+- Minimalist design with a consistent purple-and-white theme.
+
+---
+
+## 🏗️ Solution Architecture
+
+The portal acts as a centralized access layer connecting employees with organizational knowledge, resources and business solutions.
+
+```text
+                    MOON HUB
+                       |
+          ---------------------------
+          |            |            |
+       Knowledge   Initiatives   Operations
+          |            |            |
+       Induction    Academy      Contracts
+       Structure    Automation   Governance
+       Guidelines   Engagement   References
+          |            |            |
+          ---------------------------
+                       |
+              Business Resources
+                       |
+              ----------------
+              |              |
+          SharePoint     Power Automate
+```
+
+---
+
+## 💡 Business Value
+
+- Simplifies the employee induction process.
+- Reduces dependency on scattered documents and multiple information sources.
+- Improves visibility into organizational initiatives and operations.
+- Provides easier access to applications and references.
+- Encourages employee engagement and knowledge sharing.
+- Supports sustainable content management through defined administration guidelines.
+
+---
+
+## 👩‍💻 Project Overview
+
+| Attribute | Details |
+|---|---|
+| Project | Moon Hub |
+| Category | Employee Induction & Knowledge Management |
+| Platform | Microsoft SharePoint Online |
+| Solution Type | Digital Workplace / Employee Portal |
+| Primary Users | New Joiners, Employees, PMO & Administrators |
+| Focus Areas | Onboarding, Knowledge Sharing, Operations & Engagement |
+
+---
+
+**Moon Hub – One Place. Connected Knowledge. Better Experiences.**
