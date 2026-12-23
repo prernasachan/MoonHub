@@ -8,9 +8,76 @@ The portal provides a structured experience for new joiners and existing employe
 
 ---
 
+## 🖼️ Site Experience & Features
+
+<p align="left">
+  A visual walkthrough of the Moon Hub experience.
+</p>
+
+<p align="center">
+  <img width="468" height="202" alt="Moon Hub 1" src="https://github.com/user-attachments/assets/444fd5d6-5b33-403c-a13e-e20c6c2d8674" />
+  <img width="468" height="201" alt="Moon Hub 2" src="https://github.com/user-attachments/assets/e8f6211b-88a3-41b5-8ff6-31de3562d2cc" />
+</p>
+
+<p align="center">
+  <img width="468" height="202" alt="Moon Hub 3" src="https://github.com/user-attachments/assets/62141468-e39c-4fd6-9ca2-3d01bcb353a5" />
+  <img width="468" height="202" alt="Moon Hub 4" src="https://github.com/user-attachments/assets/8e77320a-dc52-4b90-8074-6f17df91a4ef" />
+</p>
+
+<p align="center">
+  <img width="468" height="204" alt="Moon Hub 5" src="https://github.com/user-attachments/assets/23e7ff83-8e38-40ea-84a2-16f4e2340496" />
+  <img width="468" height="202" alt="Moon Hub 6" src="https://github.com/user-attachments/assets/c5f362bf-3775-492c-bfd5-9cebd7bd2145" />
+</p>
+
+<p align="center">
+  <img width="468" height="202" alt="Moon Hub 7" src="https://github.com/user-attachments/assets/c118730b-6516-4497-9c1b-a646758bdd3a" />
+  <img width="468" height="203" alt="Moon Hub 8" src="https://github.com/user-attachments/assets/3b6ddbb6-16d6-487c-b374-368068ede9a1" />
+</p>
+
+<p align="center">
+  <img width="468" height="202" alt="Moon Hub 9" src="https://github.com/user-attachments/assets/e2456a02-8da9-423e-b85c-4e501e2361bc" />
+  <img width="468" height="204" alt="Moon Hub 10" src="https://github.com/user-attachments/assets/2a7f74b2-c46a-41fc-93ac-2b88e34321fc" />
+</p>
+
+<p align="center">
+  <img width="468" height="202" alt="Moon Hub 11" src="https://github.com/user-attachments/assets/7b914c83-37e2-40b4-a7d6-8ccc71ebcbfc" />
+  <img width="468" height="204" alt="Moon Hub 12" src="https://github.com/user-attachments/assets/5e32e51c-b2e4-495e-8712-65ce02da86ff" />
+</p>
+
+<p align="center">
+  <img width="468" height="204" alt="Moon Hub 13" src="https://github.com/user-attachments/assets/5a1c1a39-e8a2-492e-9de5-f003298380ec" />
+  <img width="468" height="203" alt="Moon Hub 14" src="https://github.com/user-attachments/assets/8649c515-e324-4b50-ac7a-598f69702cd1" />
+</p>
+
+<p align="center">
+  <img width="468" height="202" alt="Moon Hub 15" src="https://github.com/user-attachments/assets/8c7aee79-4d9a-4edd-a95a-076c3fbbd2f5" />
+  <img width="468" height="203" alt="Moon Hub 16" src="https://github.com/user-attachments/assets/f3106e3a-a1c2-4c34-8e6f-e8a4af026663" />
+</p>
+
+<p align="center">
+  <img width="468" height="203" alt="Moon Hub 17" src="https://github.com/user-attachments/assets/9cf89afb-c962-4691-bfa7-be3ebee21c84" />
+  <img width="468" height="203" alt="Moon Hub 18" src="https://github.com/user-attachments/assets/30f1160f-0579-4757-a936-a77b5d63b0df" />
+</p>
+
+<p align="center">
+  <img width="468" height="203" alt="Moon Hub 19" src="https://github.com/user-attachments/assets/436494ba-fe05-47ea-b2a4-4ae3de70a9d0" />
+  <img width="468" height="197" alt="Moon Hub 20" src="https://github.com/user-attachments/assets/eafe8712-d168-4b00-9ca2-5132534eff3a" />
+</p>
+
+<p align="center">
+  <img width="468" height="203" alt="Moon Hub 21" src="https://github.com/user-attachments/assets/d5dcf82a-f6ba-41ef-91c7-5a131b712224" />
+  <img width="468" height="202" alt="Moon Hub 22" src="https://github.com/user-attachments/assets/cc801861-2adf-4401-9e8c-9a40dad6d6f9" />
+</p>
+
+<p align="center">
+  <img width="468" height="203" alt="Moon Hub 23" src="https://github.com/user-attachments/assets/c98a353c-a00d-4c17-98fe-398ebc4245c0" />
+  <img width="468" height="202" alt="Moon Hub 24" src="https://github.com/user-attachments/assets/829c807e-2fbc-434d-a224-1d0fc66036fd" />
+</p>
+
+
+
 ## 🎬 Project Demo
 
-https://github.com/user-attachments/assets/83ca42ac-72fb-47bf-9a59-5067adde8f32
 
 
 https://github.com/user-attachments/assets/5e12e2fd-85cc-4a38-b630-649b737eb1ed
